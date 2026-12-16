@@ -1,0 +1,3 @@
+function validate(present,total,target){if(!Number.isSafeInteger(present)||!Number.isSafeInteger(total)||present<0||total<present)throw new RangeError("Invalid attendance counts");if(!Number.isFinite(target)||target<=0||target>100)throw new RangeError("Invalid target");}
+export function percentage(present,total){validate(present,total,100);return total===0?null:100*(present/total);}
+export function classesNeeded(present,total,target=75){validate(present,total,target);if(total===0)return 1;if(percentage(present,total)>=target)return 0;if(target===100)return Infinity;return Math.ceil((target*total-100*present)/(100-target));}
