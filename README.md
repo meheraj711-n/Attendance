@@ -15,4 +15,4 @@ Early development. The calculation engine is the first component; a user interfa
 Run `node --test` with Node.js 20 or newer to test the calculation engine once the tests are present.
 
 ## Contributions
-Please open an issue to discuss proposed changes. Do not submit real student records or personal information. Licensing is pending the owner's decision.
+Please open an issue to discuss proposed changes. Do not submit real student records or personal information. This project is licensed under the [MIT License](LICENSE).
